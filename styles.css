@@ -25,7 +25,7 @@ a { color: inherit; }
 .header-call { display: inline-flex; gap: 8px; align-items: center; color: white; font-size: 13px; text-decoration: none; }
 .header-call span:first-child { color: var(--gold-light); }
 .hero { min-height: 650px; height: min(850px, 100svh); max-height: 920px; position: relative; display: grid; place-items: center; overflow: hidden; background: var(--maroon-deep); color: white; }
-.hero-image { position: absolute; inset: 0; background: url("https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=2000&q=82") center 52%/cover no-repeat; transform: scale(1.015); animation: hero-reveal 1.2s ease-out both; }
+.hero-image { position: absolute; inset: 0; background: url("assets/hero-meal.svg") center 52%/cover no-repeat; transform: scale(1.015); animation: hero-reveal 1.2s ease-out both; }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(35 11 10 / 79%), rgb(45 16 14 / 51%) 52%, rgb(35 11 10 / 42%)), linear-gradient(0deg, rgb(35 11 10 / 57%), transparent 24%, rgb(35 11 10 / 28%)); }
 .hero:after { content: ""; position: absolute; inset: 92px 22px 48px; border: 1px solid rgb(241 217 152 / 37%); pointer-events: none; }
 .hero-content { position: relative; z-index: 1; text-align: center; padding: 92px 24px 65px; animation: rise-in .8s .12s ease-out both; }

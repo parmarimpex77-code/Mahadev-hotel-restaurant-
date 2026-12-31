@@ -16,7 +16,9 @@ window.MAHADEV_MENU = [
       ["Potato Chilli Dry", 150],
       ["Manchurian Dry", 150],
       ["Manchurian Gravy", 170],
-      ["Paneer Chilli Dry", 250]
+      ["Paneer Chilli Dry", 250],
+      ["Veg. Fry Rice", 150],
+      ["Schezwan Rice", 160]
     ]
   },
   {
@@ -103,8 +105,6 @@ window.MAHADEV_MENU = [
   {
     name: "Rice",
     items: [
-      ["Veg. Fry Rice", 150],
-      ["Schezwan Rice", 160],
       ["Steam Rice", 80],
       ["Jeera Rice", 100],
       ["Veg. Pulav", 200],

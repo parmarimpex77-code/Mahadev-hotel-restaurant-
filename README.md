@@ -10,7 +10,7 @@ The print-ready QR image in `assets/menu-qr.svg` points to that address, not to 
 
 Edit `menu-data.js`. Each category contains `[English name, price in rupees]` pairs. Preserve the printed menu's names and prices, then push the change to `main`; the Pages workflow republishes the site. The menu items and prices are rendered from this file.
 
-The current menu was transcribed from the five supplied PDF pages. Two rice dishes printed on the Starter page (Veg. Fry Rice and Schezwan Rice) are listed in the Rice category for easier browsing. All prices are whole rupees as printed.
+The current menu was transcribed from the five supplied PDF pages. Dishes printed on the Starter page remain under Starter, including Veg. Fry Rice and Schezwan Rice. All prices are whole rupees as printed.
 
 ## Local preview
 
